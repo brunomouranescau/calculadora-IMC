@@ -1,0 +1,53 @@
+head {
+    background-color: brown;
+}
+
+
+body {
+    background-color: lightblue;
+    color: black;
+    font-family: Arial;
+    text-align: center;
+}
+
+
+.conteudo {
+    background-color: white;
+    width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+
+h1 {
+    color: blue;
+    font-size: 35px;
+}
+
+
+p {
+    font-size: 20px;
+}
+
+
+img {
+    width: 300px;
+    height: 200px;
+}
+
+
+a {
+    color: blue;
+    font-size: 20px;
+}
+.copy {
+    width: 100%;
+    height: 3px;
+    background-color: rgb(72, 7, 158);
+}
+
+
+footer p {
+    font-size: 14px;
+}
